@@ -1,0 +1,19 @@
+# Indkare Road & Railway Safety Eng - Robots Configuration
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /api/admin/
+
+# AI Crawlers & Answer Engines Friendly
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+# Sitemaps
+Sitemap: https://indkare.com/sitemap.xml
+Sitemap: https://indkare.com/sitemap-images.xml

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 90" width="440" height="90" fill="none">
+  <defs>
+    <linearGradient id="yellowGradWhite" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F5C400" />
+      <stop offset="100%" stop-color="#E87524" />
+    </linearGradient>
+    <linearGradient id="shieldGradWhite" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#13263C" />
+      <stop offset="100%" stop-color="#0C1928" />
+    </linearGradient>
+  </defs>
+
+  <!-- Industrial Geometric Shield Icon -->
+  <g transform="translate(10, 10)">
+    <path d="M35 2 L65 14 L65 48 L35 68 L5 48 L5 14 Z" fill="url(#shieldGradWhite)" stroke="#F5C400" stroke-width="2.5" stroke-linejoin="round" />
+    <path d="M22 22 L22 52" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" />
+    <path d="M48 22 L48 52" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" />
+    <path d="M18 28 L52 28" stroke="#F5C400" stroke-width="2" stroke-linecap="round" />
+    <path d="M18 37 L52 37" stroke="#F5C400" stroke-width="2" stroke-linecap="round" />
+    <path d="M18 46 L52 46" stroke="#F5C400" stroke-width="2" stroke-linecap="round" />
+    <path d="M35 15 L43 28 L27 28 Z" fill="#E87524" />
+    <circle cx="35" cy="58" r="3.5" fill="#F5C400" />
+  </g>
+
+  <!-- Typography -->
+  <g transform="translate(90, 18)">
+    <text x="0" y="32" font-family="'Barlow', 'Inter', -apple-system, sans-serif" font-weight="900" font-size="34" letter-spacing="2" fill="#FFFFFF">
+      INDKARE
+    </text>
+    <rect x="175" y="10" width="4" height="24" transform="skewX(-20)" fill="url(#yellowGradWhite)" rx="2" />
+    <text x="2" y="49" font-family="'Inter', -apple-system, sans-serif" font-weight="700" font-size="11.5" letter-spacing="2.5" fill="#F5C400">
+      ROAD &amp; RAILWAY SAFETY ENG
+    </text>
+    <text x="2" y="62" font-family="'Inter', -apple-system, sans-serif" font-weight="600" font-size="8.5" letter-spacing="1" fill="#94A3B8">
+      IRC • MoRTH • RDSO COMPLIANT SYSTEMS
+    </text>
+  </g>
+</svg>
