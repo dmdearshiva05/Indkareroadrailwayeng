@@ -11,6 +11,9 @@ import {
   CheckCircle2,
   Phone,
   MessageCircle,
+  Users,
+  Briefcase,
+  Star,
 } from "lucide-react";
 import { SITE_CONFIG } from "@/config/site";
 import { IMAGES } from "@/config/images";
@@ -141,6 +144,119 @@ export default function AboutPage() {
               <p className="text-xs text-slate-600 leading-relaxed">
                 In-house hydraulic compressive testing bench (&gt; 30-tonne capacity) and retroreflective optical goniometer verifying luminous candela values as per ASTM D4280.
               </p>
+            </div>
+          </div>
+        </div>
+
+        {/* Leadership & Management */}
+        <div className="space-y-8">
+          <div className="text-center max-w-2xl mx-auto space-y-2">
+            <span className="text-xs font-black uppercase text-safetyOrange-brand tracking-wider">
+              Leadership &amp; Management
+            </span>
+            <h2 className="text-3xl font-black text-navy-900 font-heading">
+              Meet Our Managing Directors
+            </h2>
+            <p className="text-sm text-slate-600 leading-relaxed">
+              Our leadership team brings over four decades of combined expertise in highway infrastructure, railway safety systems, quality assurance, and strategic procurement across India&apos;s transportation sector.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+            {/* David */}
+            <div className="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+              <div className="relative h-72 bg-navy-950">
+                {/* TODO: replace with real director photo */}
+                <Image
+                  src={IMAGES.about.directors.david.src}
+                  alt={IMAGES.about.directors.david.alt}
+                  fill
+                  className="object-cover"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-navy-950/90 via-navy-950/30 to-transparent" />
+                <div className="absolute bottom-4 left-5 right-5 text-white">
+                  <h3 className="text-xl font-black font-heading">David</h3>
+                  <p className="text-xs text-yellow-brand font-bold uppercase tracking-wider">
+                    Managing Director
+                  </p>
+                </div>
+              </div>
+              <div className="p-6 space-y-4">
+                <div className="flex items-center gap-2 text-sm font-bold text-navy-900">
+                  <Briefcase className="w-4 h-4 text-safetyOrange-brand" />
+                  <span>20+ Years Experience in Roads &amp; Railways</span>
+                </div>
+                <ul className="space-y-2.5 text-xs text-slate-600 leading-relaxed">
+                  <li className="flex items-start gap-2">
+                    <CheckCircle2 className="w-4 h-4 text-green-600 flex-shrink-0 mt-0.5" />
+                    <span>Spearheaded highway safety infrastructure projects across multiple NHAI expressway corridors and national highway packages.</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <CheckCircle2 className="w-4 h-4 text-green-600 flex-shrink-0 mt-0.5" />
+                    <span>Deep domain expertise in MoRTH Section 800/811, IRC:SP:84, and Indian Railways safety standards for crash barrier and signaling systems.</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <CheckCircle2 className="w-4 h-4 text-green-600 flex-shrink-0 mt-0.5" />
+                    <span>Built strategic partnerships with India&apos;s leading EPC contractors, transport authorities, and state highway departments.</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <CheckCircle2 className="w-4 h-4 text-green-600 flex-shrink-0 mt-0.5" />
+                    <span>Led end-to-end execution of crash barrier, solar road stud, and high mast lighting supply operations for major expressway and railway packages.</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <CheckCircle2 className="w-4 h-4 text-green-600 flex-shrink-0 mt-0.5" />
+                    <span>Instrumental in establishing the company&apos;s reputation as a trusted supplier for Bharatmala Pariyojana and Sagarmala corridor projects.</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            {/* Harikanth */}
+            <div className="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+              <div className="relative h-72 bg-navy-950">
+                {/* TODO: replace with real director photo */}
+                <Image
+                  src={IMAGES.about.directors.harikanth.src}
+                  alt={IMAGES.about.directors.harikanth.alt}
+                  fill
+                  className="object-cover"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-navy-950/90 via-navy-950/30 to-transparent" />
+                <div className="absolute bottom-4 left-5 right-5 text-white">
+                  <h3 className="text-xl font-black font-heading">Harikanth</h3>
+                  <p className="text-xs text-yellow-brand font-bold uppercase tracking-wider">
+                    Director — Quality &amp; Procurement
+                  </p>
+                </div>
+              </div>
+              <div className="p-6 space-y-4">
+                <div className="flex items-center gap-2 text-sm font-bold text-navy-900">
+                  <Briefcase className="w-4 h-4 text-safetyOrange-brand" />
+                  <span>25+ Years Experience in Quality &amp; Procurement</span>
+                </div>
+                <ul className="space-y-2.5 text-xs text-slate-600 leading-relaxed">
+                  <li className="flex items-start gap-2">
+                    <CheckCircle2 className="w-4 h-4 text-green-600 flex-shrink-0 mt-0.5" />
+                    <span>Oversees end-to-end quality assurance and testing protocols for all road and railway safety products including crash barriers, solar studs, and signaling equipment.</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <CheckCircle2 className="w-4 h-4 text-green-600 flex-shrink-0 mt-0.5" />
+                    <span>Manages vendor development, raw material procurement, and strategic sourcing of galvanized steel, polycarbonate lenses, and solar components.</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <CheckCircle2 className="w-4 h-4 text-green-600 flex-shrink-0 mt-0.5" />
+                    <span>Ensures full compliance with IS 4759, ASTM D4280, RDSO specifications, and MoRTH standards across every production batch and shipment.</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <CheckCircle2 className="w-4 h-4 text-green-600 flex-shrink-0 mt-0.5" />
+                    <span>Instrumental in building and maintaining the company&apos;s ISO 9001:2015 certified Quality Management System with NABL-accredited test reporting.</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <CheckCircle2 className="w-4 h-4 text-green-600 flex-shrink-0 mt-0.5" />
+                    <span>Established robust procurement networks across India ensuring timely delivery and cost-efficient supply chain operations for large-scale highway and railway projects.</span>
+                  </li>
+                </ul>
+              </div>
             </div>
           </div>
         </div>

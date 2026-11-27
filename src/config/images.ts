@@ -90,6 +90,16 @@ export const IMAGES = {
       src: "/images/about/testing-lab.webp",
       alt: "Photometric and tensile testing laboratory for road safety equipment",
     },
+    directors: {
+      david: {
+        src: "/images/about/director-david.webp",
+        alt: "David – Managing Director, Indkare Road & Railway Safety Eng",
+      },
+      harikanth: {
+        src: "/images/about/director-harikanth.webp",
+        alt: "Harikanth – Director (Quality & Procurement), Indkare Road & Railway Safety Eng",
+      },
+    },
   },
   ogImage: {
     src: "/images/indkare-og-banner.webp",
