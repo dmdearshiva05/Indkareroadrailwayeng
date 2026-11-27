@@ -380,54 +380,109 @@ export default function HomePage() {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-6">
-            <div className="bg-white p-5 rounded-xl border border-slate-200 shadow-sm space-y-3 text-center flex flex-col items-center">
-              <div className="w-12 h-12 rounded-full bg-navy-900 text-yellow-brand flex items-center justify-center">
-                <Milestone className="w-6 h-6" />
+            <div className="bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden flex flex-col">
+              <div className="relative h-28 w-full bg-navy-950">
+                <Image
+                  src={IMAGES.industries.highways.src}
+                  alt={IMAGES.industries.highways.alt}
+                  fill
+                  sizes="(max-width: 768px) 100vw, 20vw"
+                  className="object-cover"
+                />
               </div>
-              <h3 className="text-sm font-bold text-navy-900">National Highways (NHAI)</h3>
-              <p className="text-xs text-industrial-muted leading-relaxed">
-                Crash barriers, road studs, and median delineators for 4/6/8 lane expressways.
-              </p>
+              <div className="p-5 space-y-2.5 text-center flex flex-col items-center">
+                <div className="w-10 h-10 -mt-10 relative z-10 rounded-full bg-navy-900 text-yellow-brand flex items-center justify-center border-2 border-white shadow">
+                  <Milestone className="w-5 h-5" />
+                </div>
+                <h3 className="text-sm font-bold text-navy-900">National Highways (NHAI)</h3>
+                <p className="text-xs text-industrial-muted leading-relaxed">
+                  Crash barriers, road studs, and median delineators for 4/6/8 lane expressways.
+                </p>
+              </div>
             </div>
 
-            <div className="bg-white p-5 rounded-xl border border-slate-200 shadow-sm space-y-3 text-center flex flex-col items-center">
-              <div className="w-12 h-12 rounded-full bg-navy-900 text-yellow-brand flex items-center justify-center">
-                <Train className="w-6 h-6" />
+            <div className="bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden flex flex-col">
+              <div className="relative h-28 w-full bg-navy-950">
+                <Image
+                  src={IMAGES.industries.railways.src}
+                  alt={IMAGES.industries.railways.alt}
+                  fill
+                  sizes="(max-width: 768px) 100vw, 20vw"
+                  className="object-cover"
+                />
               </div>
-              <h3 className="text-sm font-bold text-navy-900">Indian Railways</h3>
-              <p className="text-xs text-industrial-muted leading-relaxed">
-                400mm solar red crossing blinkers, level-crossing boards, and ROB safety rails.
-              </p>
+              <div className="p-5 space-y-2.5 text-center flex flex-col items-center">
+                <div className="w-10 h-10 -mt-10 relative z-10 rounded-full bg-navy-900 text-yellow-brand flex items-center justify-center border-2 border-white shadow">
+                  <Train className="w-5 h-5" />
+                </div>
+                <h3 className="text-sm font-bold text-navy-900">Indian Railways</h3>
+                <p className="text-xs text-industrial-muted leading-relaxed">
+                  400mm solar red crossing blinkers, level-crossing boards, and ROB safety rails.
+                </p>
+              </div>
             </div>
 
-            <div className="bg-white p-5 rounded-xl border border-slate-200 shadow-sm space-y-3 text-center flex flex-col items-center">
-              <div className="w-12 h-12 rounded-full bg-navy-900 text-yellow-brand flex items-center justify-center">
-                <Building className="w-6 h-6" />
+            <div className="bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden flex flex-col">
+              <div className="relative h-28 w-full bg-navy-950">
+                <Image
+                  src={IMAGES.industries.metro.src}
+                  alt={IMAGES.industries.metro.alt}
+                  fill
+                  sizes="(max-width: 768px) 100vw, 20vw"
+                  className="object-cover"
+                />
               </div>
-              <h3 className="text-sm font-bold text-navy-900">Metro Rail Viaducts</h3>
-              <p className="text-xs text-industrial-muted leading-relaxed">
-                High-containment bridge stanchions, spring posts, and station perimeter safety.
-              </p>
+              <div className="p-5 space-y-2.5 text-center flex flex-col items-center">
+                <div className="w-10 h-10 -mt-10 relative z-10 rounded-full bg-navy-900 text-yellow-brand flex items-center justify-center border-2 border-white shadow">
+                  <Building className="w-5 h-5" />
+                </div>
+                <h3 className="text-sm font-bold text-navy-900">Metro Rail Viaducts</h3>
+                <p className="text-xs text-industrial-muted leading-relaxed">
+                  High-containment bridge stanchions, spring posts, and station perimeter safety.
+                </p>
+              </div>
             </div>
 
-            <div className="bg-white p-5 rounded-xl border border-slate-200 shadow-sm space-y-3 text-center flex flex-col items-center">
-              <div className="w-12 h-12 rounded-full bg-navy-900 text-yellow-brand flex items-center justify-center">
-                <HardHat className="w-6 h-6" />
+            <div className="bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden flex flex-col">
+              <div className="relative h-28 w-full bg-navy-950">
+                <Image
+                  src={IMAGES.industries.contractors.src}
+                  alt={IMAGES.industries.contractors.alt}
+                  fill
+                  sizes="(max-width: 768px) 100vw, 20vw"
+                  className="object-cover"
+                />
               </div>
-              <h3 className="text-sm font-bold text-navy-900">EPC Road Contractors</h3>
-              <p className="text-xs text-industrial-muted leading-relaxed">
-                Bulk package supplies with MTC certificates, BOQ compliance, and site delivery.
-              </p>
+              <div className="p-5 space-y-2.5 text-center flex flex-col items-center">
+                <div className="w-10 h-10 -mt-10 relative z-10 rounded-full bg-navy-900 text-yellow-brand flex items-center justify-center border-2 border-white shadow">
+                  <HardHat className="w-5 h-5" />
+                </div>
+                <h3 className="text-sm font-bold text-navy-900">EPC Road Contractors</h3>
+                <p className="text-xs text-industrial-muted leading-relaxed">
+                  Bulk package supplies with MTC certificates, BOQ compliance, and site delivery.
+                </p>
+              </div>
             </div>
 
-            <div className="bg-white p-5 rounded-xl border border-slate-200 shadow-sm space-y-3 text-center flex flex-col items-center">
-              <div className="w-12 h-12 rounded-full bg-navy-900 text-yellow-brand flex items-center justify-center">
-                <Layers className="w-6 h-6" />
+            <div className="bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden flex flex-col">
+              <div className="relative h-28 w-full bg-navy-950">
+                <Image
+                  src={IMAGES.industries.smartCities.src}
+                  alt={IMAGES.industries.smartCities.alt}
+                  fill
+                  sizes="(max-width: 768px) 100vw, 20vw"
+                  className="object-cover"
+                />
               </div>
-              <h3 className="text-sm font-bold text-navy-900">Smart Cities &amp; Tolls</h3>
-              <p className="text-xs text-industrial-muted leading-relaxed">
-                High mast lighting towers, solar street lights, and toll plaza calming equipment.
-              </p>
+              <div className="p-5 space-y-2.5 text-center flex flex-col items-center">
+                <div className="w-10 h-10 -mt-10 relative z-10 rounded-full bg-navy-900 text-yellow-brand flex items-center justify-center border-2 border-white shadow">
+                  <Layers className="w-5 h-5" />
+                </div>
+                <h3 className="text-sm font-bold text-navy-900">Smart Cities &amp; Tolls</h3>
+                <p className="text-xs text-industrial-muted leading-relaxed">
+                  High mast lighting towers, solar street lights, and toll plaza calming equipment.
+                </p>
+              </div>
             </div>
           </div>
         </div>

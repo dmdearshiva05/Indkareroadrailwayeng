@@ -1,5 +1,6 @@
 import React from "react";
 import Link from "next/link";
+import Image from "next/image";
 import type { Metadata } from "next";
 import {
   ShieldCheck,
@@ -12,6 +13,7 @@ import {
   Scale,
 } from "lucide-react";
 import { SITE_CONFIG } from "@/config/site";
+import { IMAGES } from "@/config/images";
 
 export const metadata: Metadata = {
   title: "Quality & Standards Compliance | MoRTH, IRC & RDSO Certified",
@@ -133,12 +135,25 @@ export default function QualityCertificationsPage() {
 
         {/* Testing Methodology */}
         <div className="bg-white p-8 sm:p-10 rounded-2xl border border-slate-200 shadow-sm space-y-6">
-          <h2 className="text-2xl font-black text-navy-900 font-heading">
-            Laboratory Testing Protocols &amp; Batch Documentation
-          </h2>
-          <p className="text-sm text-slate-700 leading-relaxed">
-            Every Indkare consignment is dispatched alongside an official Quality Dossier comprising:
-          </p>
+          <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 items-center">
+            <div className="lg:col-span-2 space-y-3">
+              <h2 className="text-2xl font-black text-navy-900 font-heading">
+                Laboratory Testing Protocols &amp; Batch Documentation
+              </h2>
+              <p className="text-sm text-slate-700 leading-relaxed">
+                Every Indkare consignment is dispatched alongside an official Quality Dossier comprising:
+              </p>
+            </div>
+            <div className="relative h-44 w-full rounded-xl overflow-hidden border border-slate-200 bg-navy-950">
+              <Image
+                src={IMAGES.about.testingLab.src}
+                alt={IMAGES.about.testingLab.alt}
+                fill
+                sizes="(max-width: 1024px) 100vw, 33vw"
+                className="object-cover"
+              />
+            </div>
+          </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs text-slate-700">
             <div className="p-4 rounded-xl bg-slate-50 border border-slate-200 flex items-start space-x-3">
